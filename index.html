@@ -191,25 +191,20 @@ h3{font-size:21px}
 .svc-more{margin-top:22px;text-align:center;font-size:15px;color:var(--muted)}
 .svc-more b{color:var(--ink);font-weight:600}
 
-/* ===== BEFORE/AFTER SLIDER ===== */
-.ba-wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+/* ===== FEATURED SHOWCASE ===== */
+.ba-wrap{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
 @media(max-width:820px){.ba-wrap{grid-template-columns:1fr;gap:28px}}
-.ba{position:relative;aspect-ratio:3/4;border-radius:16px;overflow:hidden;border:1px solid var(--line-2);user-select:none;box-shadow:0 24px 54px -30px rgba(0,0,0,.5);max-width:460px;width:100%;margin:0 auto}
-.ba>img.base{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.ba-after{position:absolute;inset:0}
-.ba-after img{width:100%;height:100%;object-fit:cover}
-.ba-div{position:absolute;top:0;bottom:0;left:50%;width:3px;background:#fff;transform:translateX(-50%);pointer-events:none;box-shadow:0 0 12px rgba(0,0,0,.5)}
-.ba-handle{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:46px;height:46px;border-radius:50%;background:var(--gold);border:3px solid #fff;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(0,0,0,.4)}
-.ba-handle .ico{width:22px;height:22px;color:#fff;stroke-width:2.6}
-.ba-lab{position:absolute;bottom:14px;font-family:'Sora',sans-serif;font-weight:700;font-size:12px;letter-spacing:.08em;text-transform:uppercase;padding:6px 12px;border-radius:6px;color:#fff;pointer-events:none}
-.ba-lab.a{left:14px;background:var(--gold)}
-.ba-lab.b{right:14px;background:rgba(22,19,16,.82)}
-.ba-range{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize}
+.ba{position:relative;aspect-ratio:3/4;border-radius:16px;overflow:hidden;border:1px solid var(--line-2);box-shadow:0 24px 54px -30px rgba(0,0,0,.5);max-width:460px;width:100%;margin:0 auto}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ba-lab{position:absolute;bottom:14px;left:14px;font-family:'Sora',sans-serif;font-weight:700;font-size:12px;letter-spacing:.08em;text-transform:uppercase;padding:6px 12px;border-radius:6px;color:#fff;background:var(--gold)}
 .ba-cap .eyebrow{color:var(--gold-d)}
 .ba-cap h2{margin-top:12px}
 .ba-cap p{margin-top:14px;color:var(--muted);font-size:16px;max-width:440px}
-.ba-cap .hint{margin-top:16px;display:inline-flex;align-items:center;gap:9px;font-size:13px;color:var(--ink);background:var(--surface);border:1px solid var(--line-2);padding:9px 15px;border-radius:100px}
-.ba-cap .hint .ico{width:16px;height:16px;color:var(--gold);stroke-width:2.4}
+.ba-cap .pts{margin-top:18px;display:grid;gap:11px}
+.ba-cap .pt{display:flex;gap:11px;align-items:flex-start;font-size:15px;color:var(--muted)}
+.ba-cap .pt .ico{width:19px;height:19px;color:var(--gold);stroke-width:2.4;flex-shrink:0;margin-top:3px}
+.ba-cap .pt b{color:var(--ink);font-weight:600}
+.ba-cap .cta-row{margin-top:22px}
 
 /* ===== IMAGE BAND ===== */
 .imgband{position:relative;overflow:hidden}
@@ -439,7 +434,7 @@ footer a{color:#8E877A}footer a:hover{color:#fff}
     <nav id="navLinks" class="nav-links">
       <a href="#quote">Free Estimate</a>
       <a href="#services">Services</a>
-      <a href="#work">Before &amp; After</a>
+      <a href="#work">Our Work</a>
       <a href="#why">Why Us</a>
       <a href="#area">Area</a>
       <a href="#contact">Contact</a>
@@ -543,22 +538,25 @@ footer a{color:#8E877A}footer a:hover{color:#fff}
   </div>
 </section>
 
-<!-- BEFORE / AFTER SLIDER -->
+<!-- FEATURED PROJECT -->
 <section class="band" id="work" style="background:var(--surface)">
   <div class="wrap ba-wrap">
-    <div class="ba" id="ba">
-      <img class="base" src="images/before.jpg" alt="New entry door mid-install, still tagged and unfinished">
-      <div class="ba-after" id="baAfter"><img src="images/after.jpg" alt="The finished entry door with a clean threshold and welcome mat"></div>
-      <span class="ba-lab a">After</span>
-      <span class="ba-lab b">Before</span>
-      <div class="ba-div" id="baDiv"><div class="ba-handle"><svg class="ico"><use href="#i-arrows"/></svg></div></div>
-      <input type="range" min="0" max="100" value="50" class="ba-range" id="baRange" aria-label="Drag to compare before and after">
+    <div class="ba">
+      <img src="images/feature.jpg" alt="Finished craftsman entry door install with welcome mat on a Portland home">
+      <span class="ba-lab">Completed</span>
     </div>
     <div class="ba-cap">
-      <span class="eyebrow">Before &amp; After</span>
-      <h2>See the difference</h2>
-      <p>A real entry-door replacement here in Portland — from a bare, mid-install opening to a finished, welcoming front door. Drag the slider to see it.</p>
-      <span class="hint"><svg class="ico"><use href="#i-arrows"/></svg>Drag to reveal</span>
+      <span class="eyebrow">Featured Project</span>
+      <h2>Finished &amp; ready to welcome you home</h2>
+      <p>A new craftsman entry door installed on a Portland home — leaded-glass panel, clean trim, and a solid, weather-tight fit. Small details, done right.</p>
+      <div class="pts">
+        <div class="pt"><svg class="ico"><use href="#i-check"/></svg><span><b>Quality materials.</b> Craftsman-style door with a decorative glass insert.</span></div>
+        <div class="pt"><svg class="ico"><use href="#i-check"/></svg><span><b>Clean finish.</b> Tight trim, level threshold and a tidy, welcoming entry.</span></div>
+        <div class="pt"><svg class="ico"><use href="#i-check"/></svg><span><b>Built to last.</b> Weather-tight and solid — the kind of work we stand behind.</span></div>
+      </div>
+      <div class="cta-row">
+        <a href="#quote" class="btn btn-gold"><svg class="ico"><use href="#i-ruler"/></svg>Start your project</a>
+      </div>
     </div>
   </div>
 </section>
@@ -611,8 +609,8 @@ footer a{color:#8E877A}footer a:hover{color:#fff}
     </div>
     <div class="gal">
       <button onclick="openLB(0)"><img src="images/work1.jpg" alt="Modern bathroom remodel with marble-look tile and black slate floor"></button>
-      <button onclick="openLB(1)"><img src="images/work2.jpg" alt="Finished craftsman entry door with welcome mat"></button>
-      <button onclick="openLB(2)"><img src="images/work3.jpg" alt="Cedar deck and railing build in progress"></button>
+      <button onclick="openLB(1)"><img src="images/work2.jpg" alt="Cedar deck and railing built by True Transformation"></button>
+      <button onclick="openLB(2)"><img src="images/work3.jpg" alt="New craftsman entry door installed on a Portland home"></button>
     </div>
   </div>
 </section>
@@ -876,18 +874,9 @@ links.querySelectorAll('a').forEach(function(a){a.addEventListener('click',funct
 /* reveal */
 if('IntersectionObserver' in window){var io=new IntersectionObserver(function(en){en.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12});document.querySelectorAll('.rv').forEach(function(el){io.observe(el);});}else{document.querySelectorAll('.rv').forEach(function(el){el.classList.add('in');});}
 
-/* before/after slider */
-(function(){
-  var range=$('baRange'),after=$('baAfter'),div=$('baDiv');
-  if(!range) return;
-  function set(v){after.style.clipPath='inset(0 '+(100-v)+'% 0 0)';div.style.left=v+'%';}
-  range.addEventListener('input',function(){set(+range.value);});
-  set(50);
-})();
-
 /* lightbox */
 var LB=['images/work1.jpg','images/work2.jpg','images/work3.jpg'];
-var LBA=['Modern bathroom remodel with marble-look tile and slate floor','Finished craftsman entry door with welcome mat','Cedar deck and railing build in progress'];
+var LBA=['Modern bathroom remodel with marble-look tile and slate floor','Cedar deck and railing built by True Transformation','New craftsman entry door installed on a Portland home'];
 function openLB(i){$('lbImg').src=LB[i];$('lbImg').alt=LBA[i];$('lb').style.display='flex';}
 function closeLB(){$('lb').style.display='none';}
 
